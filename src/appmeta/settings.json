@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "version": 2,
+  "fields": {
+    "pattern": {
+      "label": "Pattern (0=Box, 1=4-7-8, 2=Calm, 3=Sigh, 4=Awake)",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "max": 4
+    },
+    "duration_min": {
+      "label": "Duration in min (0 = Endless)",
+      "type": "integer",
+      "default": 3,
+      "min": 0,
+      "max": 20
+    },
+    "style": {
+      "label": "Animation (0=Bloom, 1=Orb, 2=Wave, 3=Lungs)",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "max": 3
+    },
+    "sound": {
+      "label": "Completion sound",
+      "type": "boolean",
+      "default": true
+    },
+    "led_pulse": {
+      "label": "LED pulse on phase change",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}
