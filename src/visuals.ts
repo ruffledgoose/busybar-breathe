@@ -48,7 +48,7 @@ function smootherstep(t: number): number {
 }
 
 /**
- * Plush, non-linear "bauchige" breathing curve inspired by Apple Watch Mindfulness:
+ * Plush, non-linear, full-bodied breathing curve inspired by Apple Watch Mindfulness:
  * - Inhale: slow gentle start, lush belly swell through the middle, buoyant linger at the top (0 -> 1).
  * - Hold in: continuous at both boundaries (exact 1.0 at p=0 and p=1), gentle soft float in the middle.
  * - Exhale: soft unhurried release, smooth glide down, calm settle at the bottom (1 -> 0).

@@ -1,9 +1,10 @@
 {
   "name": "breathe",
   "private": true,
-  "version": "1.0.0",
-  "description": "Atem-Coach mit wählbaren Atemmustern und fließenden Animationen",
-  "author": "maikerdmann",
+  "version": "1.0.1",
+  "description": "Guided breathing coach for BUSY Bar with selectable patterns and fluid animations",
+  "author": "ruffledgoose",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "typecheck": "tsc",
