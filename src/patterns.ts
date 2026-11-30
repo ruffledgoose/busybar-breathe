@@ -125,4 +125,4 @@ export const PHASE_LED: Record<PhaseKind, string> = {
   hold_out: "#4060B0FF",
 };
 
-export const DONE_SOUND = "busy/session_completed.snd";
+export const DONE_SOUND = "shared/calendar_reminder_ends.snd";
